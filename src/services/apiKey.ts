@@ -12,7 +12,7 @@
 // ============================================================================
 // >>> ENTER YOUR API KEY HERE AND SAVE THIS FILE <<<
 // ============================================================================
-export const API_KEY: string = "gc-gAAAAABquhUTuSHjo_VnhUCHHt1rNYcNUPvoBtvfbn9H1kdzQbjFXqeKQbgAg6_eieuKxGXGqMNjQj1PcMi7-GixrwqNF2qLfg==";
+export const API_KEY: string = "";
 // ============================================================================
 
 export const API_KEY_HEADER = "X-API-Key";
