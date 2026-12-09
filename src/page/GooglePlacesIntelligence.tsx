@@ -503,18 +503,18 @@ export default function GooglePlacesIntelligence() {
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://gcrawlai.com/google-places",
-        url: "https://gcrawlai.com/google-places",
-        name: "Google Places Scraper & Maps Intelligence API | GcrawlAI",
+        "@id": "https://gcrawlai.com/local-business-intelligence",
+        url: "https://gcrawlai.com/local-business-intelligence",
+        name: "Google Maps Data Extraction Platform — Local Business Data Intelligence | GcrawlAI",
         description:
-          "Extract Google Maps Local Pack entities, canonical place_id, data_cid, GPS coordinates, live hours, and category classifications in real time.",
+          "Google Maps Data Extraction Platform to extract Local Pack entities, canonical place_id, data_cid, GPS coordinates, live hours, ratings, and competitor benchmarks in real time.",
       },
       {
         "@type": "SoftwareApplication",
-        name: "GcrawlAI Google Places Extractor",
+        name: "Google Maps Data Extraction Platform (GcrawlAI)",
         applicationCategory: "DeveloperApplication",
         operatingSystem: "Web, REST API",
-        url: "https://gcrawlai.com/google-places",
+        url: "https://gcrawlai.com/local-business-intelligence",
       },
     ],
   };
@@ -522,10 +522,10 @@ export default function GooglePlacesIntelligence() {
   return (
     <div className="gpi-page-wrapper">
       <SEO
-        title="Google Places Scraper & Local Intelligence API | GcrawlAI"
-        description="Extract Google Maps Local Pack, canonical place_id, data_cid, GPS coordinates, verified opening hours, and ratings in real time without browser maintenance."
-        keywords="google maps scraper, google places api, local pack extraction, place_id resolution, data_cid scraper, google business scraper, local seo data, b2b lead generation"
-        url="https://gcrawlai.com/google-places"
+        title="Google Maps Data Extraction Platform — Local Business Data Intelligence | GcrawlAI"
+        description="Google Maps Data Extraction Platform by GcrawlAI. Extract Google Maps Local Pack, canonical place_id, data_cid, GPS coordinates, verified opening hours, and ratings in real time."
+        keywords="google maps data extraction platform, google maps scraper, google places api, local business data intelligence, local pack extraction, place_id resolution, data_cid scraper, b2b lead generation"
+        url="https://gcrawlai.com/local-business-intelligence"
         schema={placesSchema}
       />
 
