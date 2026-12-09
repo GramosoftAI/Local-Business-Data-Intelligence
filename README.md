@@ -19,11 +19,14 @@
   <a href="https://gcrawlai.com/local-business-intelligence" target="_blank">
     <img src="https://img.shields.io/badge/Live_Platform-Local_Intelligence-008080?style=for-the-badge&logo=googlemaps&logoColor=white" alt="GcrawlAI Local Business Intelligence">
   </a>
-  <a href="https://gcrawlai.com/console" target="_blank">
-    <img src="https://img.shields.io/badge/Cloud_Console-50_Free_Requests-2563eb?style=for-the-badge&logo=googlecloud&logoColor=white" alt="GcrawlAI Console">
+  <a href="https://gcrawlai.com/playground" target="_blank">
+    <img src="https://img.shields.io/badge/Playground-50_Free_Requests-2563eb?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Interactive Playground">
   </a>
   <a href="https://gcrawlai.com/docs" target="_blank">
     <img src="https://img.shields.io/badge/API_Docs-Google_Maps_Search-15803d?style=for-the-badge&logo=swagger&logoColor=white" alt="API Documentation">
+  </a>
+  <a href="https://gcrawlai.com/guide/documentation" target="_blank">
+    <img src="https://img.shields.io/badge/Help_Center-User_Guides-teal?style=for-the-badge&logo=bookstack&logoColor=white" alt="User Guides">
   </a>
   <a href="https://github.com/GramosoftAI/Local-Business-Data-Intelligence/stargazers">
     <img src="https://img.shields.io/github/stars/GramosoftAI/Local-Business-Data-Intelligence?style=for-the-badge&logo=github&color=gold" alt="GitHub Stars">
@@ -425,8 +428,11 @@ Contributions, issues, and feature requests are welcome!
 
 ### Official Links
 * **GcrawlAI Platform**: [https://gcrawlai.com](https://gcrawlai.com)
+* **Interactive Playground**: [https://gcrawlai.com/playground](https://gcrawlai.com/playground)
 * **Cloud Console & API Keys**: [https://gcrawlai.com/console](https://gcrawlai.com/console)
 * **API Documentation**: [https://gcrawlai.com/docs](https://gcrawlai.com/docs)
+* **User Guides & Help Center**: [https://gcrawlai.com/guide/documentation](https://gcrawlai.com/guide/documentation)
+* **Contact & Support**: [https://gcrawlai.com/contact-us](https://gcrawlai.com/contact-us)
 * **Core Open-Source Engine**: [GramosoftAI/GcrawlAI](https://github.com/GramosoftAI/GcrawlAI)
 * **Google Flights Data Extraction**: [GramosoftAI/Flight-Price-Intelligence](https://github.com/GramosoftAI/Flight-Price-Intelligence)
 
